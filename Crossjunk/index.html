@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Mad Libs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Crazy Adventure Mad Libs! 📝</h1>
+
+        <div id="input-area">
+            <p>Enter your words below and click 'Generate Story'!</p>
+            <label for="adjective1">Adjective:</label>
+            <input type="text" id="adjective1"><br>
+
+            <label for="noun1">Plural Noun:</label>
+            <input type="text" id="noun1"><br>
+
+            <label for="verbing">Verb (-ing):</label>
+            <input type="text" id="verbing"><br>
+
+            <label for="place">Place:</label>
+            <input type="text" id="place"><br>
+
+            <button onclick="generateStory()">Generate Story</button>
+        </div>
+
+        <div id="story-output" class="hidden">
+            <h2>Your Adventure!</h2>
+            <p id="story-text"></p>
+            <button onclick="window.location.reload()">Start Over</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
